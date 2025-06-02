@@ -1,4 +1,3 @@
-# Welcome to the Remommender wiki!
+# Welcome to the Remommender documentation!
 
-## Sections
-* Architecture documentation
+* [[Architecture documentation]]
