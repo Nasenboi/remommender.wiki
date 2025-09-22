@@ -1,3 +1,7 @@
-# Welcome to the Remommender documentation!
+# Welcome to the Remommender code documentation!
 
-* [[Architecture documentation]]
+* 📖 [Getting Started](#getting-started)
+* ⚙️ [Installation](Installation)
+* 📚 [API Reference](API-Reference)
+* 🤝 [Contributing](Contributing)
+* 🛠️ [ADR - Architecture Decision Record](ADR)
