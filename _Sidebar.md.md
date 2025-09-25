@@ -7,5 +7,5 @@
     * [[Recommendation Algorithm Explained]]
     * [[API Reference]]
     * [[Contributing]]
-    * [[ADR]]
+    * [[Achitecure]]
     * [[Future Goals]]
