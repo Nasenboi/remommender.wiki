@@ -7,3 +7,4 @@
     * [[API Reference]]
     * [[Contributing]]
     * [[ADR]]
+    * [[Future Goals]]
