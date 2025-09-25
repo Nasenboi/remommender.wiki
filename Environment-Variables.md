@@ -10,7 +10,7 @@ The table below lists all possible environment variables. These may be set by a 
 |MEDIA\_ROOT|Backend|The root folder where media files (songs and album artworks) are stored, additional sub-directories are created automatically, if they do not exist |
 |SQL\_PATH|Backend| The path to the SQL server file used by the Django DB |
 |_PRE\_CALC\_JSON\_PATH_|Backend| The path to pre calculated json data, see [Pre Calculated Data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data) |
-|_PRE\_CALC\_AUDIO\_PATH_|Backend| The path to the songs from pre calculated song data |
-|_PRE\_CALC\_ALBUM\_ART\_PATH_|Backend| The path to the album artworks from pre calculated song data |
+|_PRE\_CALC\_AUDIO\_PATH_|Backend| The path to the songs from pre calculated song data, see [Pre Calculated Data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data)  |
+|_PRE\_CALC\_ALBUM\_ART\_PATH_|Backend| The path to the album artworks from pre calculated song data, see [Pre Calculated Data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data)  |
 
 ## Additional Configurations
