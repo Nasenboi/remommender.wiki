@@ -13,3 +13,5 @@ git clone https://github.com/Nasenboi/remommender.git
 ```sh
 docker compose up -d .
 ```
+
+## Pre Calculated Data
