@@ -8,7 +8,7 @@ To build the docker containers from the source code you have to:
 ```sh
 git clone https://github.com/Nasenboi/remommender.git
 ```
-2. set important environment variables, either in the docker compose file or in a _.env_ file, we recommend the latter, so it is possible to run backend Server commands without a docker container, see [below](Installation#backend-server-without-docker). (see [[Environment Variables]])
+2. set important environment variables, either in the docker compose file or in a _.env_ file, see [[Environment Variables]]. We recommend the latter, so it is possible to run backend Server commands without a docker container, see [below](https://github.com/Nasenboi/remommender/wiki/Installation#backend-server-without-docker)
 3. run the docker compose command (in the project root folder) to build and run the containers.
 ```sh
 docker compose up -d .
