@@ -1,9 +1,10 @@
 * **[[Home]]**
 * **Getting Started**
     * [[Installation]]
-    * [[Functionality]]
     * [[Environment Variables]]
-* **Development*
+    * [[User Guide]]
+* **Development**
+    * [[Recommendation Algorithm Explained]]
     * [[API Reference]]
     * [[Contributing]]
     * [[ADR]]
