@@ -32,7 +32,7 @@ To reduce the chance of any circular imports we created a core app, which contai
 
 ## Frontend
 
-- WIP - 
+\- WIP - 
 
 ## Notebooks
 
