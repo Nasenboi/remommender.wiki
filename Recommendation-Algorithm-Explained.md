@@ -13,7 +13,7 @@ Briefly, the SER model uses the raw audio input, which is normalized and process
 
 This algorithm calculates how likely it is, that a song should be changed. When the mood of the user stays the same, the song should be less likely to change, this way the current song keeps playing during one more speech intervals. Otherwise, if the user has a sudden change in emotion, the recommended song should be more likely to change as well. The algorithm consists of a total of three functions: _update\_samples_, _get\_slope\_probability_, and _\_get\_welford\_values_.
 
-Each user has a session, this session is being used to track the last 10 emotion values and old mean values, among other things. The _update\_samples_ function updates the users session data. Using the session data the Welford values are being calculated (_\_get\_welford\_values_) for each speech iteration. The result is are three values for each emotion dimension: mean, population variance and sample variance. For the algorithm at hand only the mean values are being used.
+Each user has a session, this session is being used to track the last 10 emotion values and old mean values, among other things. The _update\_samples_ function updates the users session data. Using the session data the Welford values are being calculated (_\_get\_welford\_values_) for each speech iteration. The result is are three values for each emotion dimension: mean, population variance and sample variance. For the algorithm at hand only the mean values are being used. The formula for the algorithm is as follows:
 
 Input Variables
 * mean = $(\mu_v, \mu_a)$ (current mean vector):
@@ -27,6 +27,20 @@ Input Variables
 2. $\text{slope-probablity}_\text{raw} = \tanh((\delta-T) ⋅ G)$
 3. $\text{slope-probablity}=min(max(\text{slope-probablity}_\text{raw}​,0),1.0)$
 
-### Decision Making Process
+### Song recommendation
+
+The recommended song should match the emotional state of the user. Every song in the database has emotional values (arousal, valuence) attached to it. To get the most fitting songs a nearest neighbor search is being executed. Besides the two emotion dimensions, additional filters can be add by the user, like the genre, or the tempo in BPM.
+Lastly all previously played songs, stored via the session data, are dropped from the song list as well.
+
+The user will receive the most fitting song that has not been played yet.
+
+## Decision Making Process
+
+The user will never have to manually play or choose a song. But they can choose how the next song is being chosen.
+
+Firstly they can choose, which emotional dimension should be more important for the song switching value. They can also adjust the song switching threshold when a song should be switched, if it should be more often to be more reactive, or not, so songs get played for a longer amount of time, or even until they end.
+
+Secondly the user can choose the general direction of the songs that should be played like the genre. If the user does not like the songs that are being recommended, they can always view the available songs at hand and upload additional songs to their liking.
+
 
   
