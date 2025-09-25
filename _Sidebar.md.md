@@ -1,9 +1,9 @@
 * **[[Home]]**
 * **Getting Started**
     * [[Installation]]
+    * [[Functionality]]
     * [[Environment Variables]]
-    * [[User Guide]]
-* **Development**
+* **Development*
     * [[API Reference]]
     * [[Contributing]]
     * [[ADR]]
