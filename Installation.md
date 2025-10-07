@@ -66,8 +66,8 @@ Because of the origin of the source code, the pre calculated features object loo
     "voice": "float", 
     "bpm": "int",
     "genres": {
-       "top3_genres": {},
-       "all_genres": {},
+       "top3_genres": "dict",
+       "all_genres": "dict",
     }
 }
 ```
