@@ -29,7 +29,7 @@ Input Variables
 
 ### Song recommendation
 
-The recommended song should match the emotional state of the user. Every song in the database has emotional values (arousal, valuence) attached to it. To get the most fitting songs a nearest neighbor search is being executed. Besides the two emotion dimensions, additional filters can be add by the user, like the genre, or the tempo in BPM.
+The recommended song should match the emotional state of the user. Every song in the database has emotion values (arousal, valuence) attached to it. To get the most fitting songs, a nearest neighbor search is being executed. Besides the two emotion dimensions, additional filters can be added by the user, like the genre, or the tempo in BPM.
 Lastly all previously played songs, stored via the session data, are dropped from the song list as well.
 
 The user will receive the most fitting song that has not been played yet.
@@ -38,9 +38,9 @@ The user will receive the most fitting song that has not been played yet.
 
 The user will never have to manually play or choose a song. But they can choose how the next song is being chosen.
 
-Firstly they can choose, which emotional dimension should be more important for the song switching value. They can also adjust the song switching threshold when a song should be switched, if it should be more often to be more reactive, or not, so songs get played for a longer amount of time, or even until they end.
+Firstly they can choose, which emotional dimension should be more important for the song switching probability. They can also adjust the song switching threshold when a song should be switched, if it should be more often to be more reactive, or not, so songs get played for a longer amount of time, or even until they conclude.
 
-Secondly the user can choose the general direction of the songs that should be played like the genre. If the user does not like the songs that are being recommended, they can always view the available songs at hand and upload additional songs to their liking.
+Secondly the user can choose the general direction of the songs that should be played like the genre. If the user does not like the any song that is being recommended, they can always view the available songs at hand and upload additional songs to their liking.
 
 
   
