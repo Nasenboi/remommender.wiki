@@ -68,7 +68,7 @@ You are free to add additional filters to the recommendation:
 |-|-|
 |Genre|The genre of the song (each song has three most likely genres, the chosen genre will be in the top three)|
 |Authenticity|An abstract value describing the uniqueness of a song. A high authenticity is more acoustic most of the time.|
-|Timeliness|An abstract value the likeliness that the song was composed for a modern era.|
+|Timeliness|An abstract value describing the likeliness that the song was composed for a modern era.|
 |Complexity|An abstract value describing the musical complexity of the song overall.|
 |Danceability|An abstract value describing the likeliness to be a danceable track.|
 |Tonal|An abstract value describing the amount of tonality of the whole song.|
