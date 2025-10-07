@@ -32,15 +32,19 @@ To verify that your music has been added to the database click on the library ic
 Now that you understand the base workflow and how to add new songs to the database, you may want to further customize your music recommendation session. This can be done via the settings button on the homepage. There are multiple settings you can edit.
 
 ## Base Settings
-
+<div style="display: flex; align-items: center; margin-bottom: 10px;">
 <img alt="Base_Settings" src="https://github.com/user-attachments/assets/27853320-c2ac-4aeb-9454-ee2126258549" />
-
+  <div style="margin-left: 20px;">Your Base Settings description</div>
+</div>
 
 ## Session Settings
-
+<div style="display: flex; align-items: center; margin-bottom: 10px;">
 <img alt="Session_Settings" src="https://github.com/user-attachments/assets/b6c6012b-678a-486a-9732-5c88856c616a" />
-
+  <div style="margin-left: 20px;">Your Base Settings description</div>
+</div>
 
 ## Filter Settings
-
-
+<div style="display: flex; align-items: center; margin-bottom: 10px;">
+<img alt="Filter_Settings" src="https://github.com/user-attachments/assets/714e382a-6b84-4126-8082-d696a18b0781" />
+  <div style="margin-left: 20px;">Your Base Settings description</div>
+</div>
