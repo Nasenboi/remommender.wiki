@@ -1,7 +1,14 @@
 # Welcome to the Remommender code documentation!
 
-* 📖 [Getting Started](#getting-started)
-* ⚙️ [[Installation]]
-* 📚 [API Reference](API-Reference)
-* 🤝 [Contributing](Contributing)
+The Remommender is an application for recommending music based on emotion observed in real-time speech. When you start talking, the web app will automatically select music based on the emotion it detects in your speech. The app was developed as part of the _Music informatics_ course at the [University of Applied Sciences Düsseldorf](https://www.hs-duesseldorf.de/).
+
+Below you will find detailed documentation of the application from both a technical and a user perspective.
+
+* 📖 [[User guide]]
+* 👨‍💻 [[Installation]]
+* ⚙️ [[Environment variables]]
+* 🎵 [[Overview of the recommendation process and design decisions]]
+* 📚 [[Recommendation algorithm explained]]
 * 🛠️ [[Architecture]]
+* ℹ️ [[API reference]]
+* 📅 [[Future enhancements]]
