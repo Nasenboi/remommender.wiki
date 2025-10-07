@@ -72,5 +72,5 @@ You are free to add additional filters to the recommendation:
 |Complexity|An abstract value describing the musical complexity of the song overall.|
 |Danceability|An abstract value describing the likeliness to be a danceable track.|
 |Tonal|An abstract value describing the amount of tonality of the whole song.|
-|Voice|An abstract value describing the amount of voice in the whole song.|
+|Voice|An abstract value describing the amount of voice over the whole song.|
 |BPM|The tempo of the song in beats per minute (BPM).|
