@@ -15,8 +15,10 @@ git clone https://github.com/Nasenboi/remommender.git
 > |- /srv  
 > |----|- db.sqlite3  
 > |----|- /Media  
-> |- /Models  
-> If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables. The rest will be done automatically by the startup script of the docker container.
+> |- /Models
+> |----|- <ML Models>  
+
+> Also Note: If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables. The rest will be done automatically by the startup script of the docker container.
 3. Run the docker compose command (in the project root folder) to build and run the containers.
 ```sh
 docker compose build backend frontend && docker compose up
