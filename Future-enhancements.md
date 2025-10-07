@@ -18,7 +18,7 @@
 * Outcome of this change: more filtering / customization options
 
 ### More Song and Album CRUD Actions
-* Add a list of songs, add an option to delete albums, add an option to upload an entire album within the frontend ...
+* Add a list of songs, add an option to delete albums, add an option to upload an entire album within the frontend, add a search feature ...
 * Outcome of this change: better song / album library management
 
 ### Use Open Source Models
