@@ -65,7 +65,7 @@ You are free to add additional filters to the recommendation:
 
 |Setting|Description|
 |-|-|
-|Genre|The genre of the song (each song has three most likely genres, predicted by an ML model, the genre chosen will be in the top three)|
+|Genre|The genre of the song (each song has three most likely genres, predicted by a ML model, the genre chosen will be in the top three)|
 |Authenticity|An abstract value describing the uniqueness of a song. A high authenticity is more acoustic most of the time.|
 |Timeliness|An abstract value the likeliness that the song was composed for a modern era.|
 |Complexity|An abstract value descibing the musical complexity of the song overall.|
