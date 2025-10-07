@@ -5,7 +5,7 @@ To start an emotion based music recommendation session, first visit the homepage
 > Note: No public hosting is available yet, as the Software is not in a secure and releaseable state yet.
 > To use the remommender app, you have to host a server yourself, see [[Installation]]
 
-<img width="1883" height="921" alt="Homepage" src="https://github.com/user-attachments/assets/386ce130-d793-4d71-9bab-35e6192b348c" />
+<img alt="Homepage" src="https://github.com/user-attachments/assets/386ce130-d793-4d71-9bab-35e6192b348c" />
 
 
 Then, you can start recording your voice by pressing the microphone button, allow the recording of your specified microphone, if the browser asks and the music is ready to play!
