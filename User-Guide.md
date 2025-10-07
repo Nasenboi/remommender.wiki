@@ -46,7 +46,8 @@ Now that you understand the basic workflow and how to add new songs to the datab
 ## Session Settings
 
 To keep track of the estimated emotional state of your speech, session cookies are used. Previously played songs are saved in the session as well.  
-> Note: If you end your current session and do not start a new one, previously played songs are not noted as well as the past emotion samples. > First and foremost this will lead to a very high switch probability, meaning the song will change with every interval. Secondly songs may be > recommended twice.
+> Note: If you end your current session and do not start a new one, previously played songs are not noted as well as the past emotion samples.   > First and foremost this will lead to a very high switch probability, meaning the song will change with every interval.  
+> Secondly songs may be  recommended twice.
 
 <img alt="Session_Settings" src="https://github.com/user-attachments/assets/b6c6012b-678a-486a-9732-5c88856c616a" />
 
