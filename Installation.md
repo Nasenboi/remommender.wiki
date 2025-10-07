@@ -48,10 +48,27 @@ Not every song has to be uploaded by a user. If the emotional features of a song
 Because of the origin of the source code, the pre calculated features object looks a bit different than the database schema the backend currently uses. Below is a JSON Example of what fields are necessary for the pre calculated features JSON object:
 ```json
 {
-  title: str
-  artist: str
-  features: {
-
+  "title": "str",
+  "artist": "str", 
+  "album": "str",
+  "ids": {
+    "artwork_id": "str",
+    "track_id": "str"
+  },
+  "features": {
+    "valence": "float",
+    "arousal": "float", 
+    "authenticity": "float",
+    "timeliness": "float",
+    "complexity": "float",
+    "danceability": "float",
+    "tonal": "float",
+    "voice": "float", 
+    "bpm": "int"
+  },
+  "genres": {
+     "top3_genres": {},
+     "all_genres": {},
   }
 }
 ```
