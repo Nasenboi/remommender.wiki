@@ -7,7 +7,7 @@ The table below lists all possible environment variables. Necessary environment 
 |Name|Scope|Description|
 |-|-|-|
 |**SECRET\_KEY**|Backend|The secret key for the django backend server, used for cryptographic signing|
-|**FRONTEND_URL**|Backend|A comma separated "list" of URL strings, necessary for CORS.|
+|**FRONTEND_URL**|Backend|A comma separated list of URL strings, necessary for CORS.|
 |**VITE_BACKEND_BASE_URL**|Frontend|The URL of the backend server|
 |MEDIA\_URL|Backend|The URL prefix added to the URL of a media file. These media files include the songs and album artworks that were uploaded by users, ex. SERVER_URL/MEDIA\_URL/songs/<id> => link to a specific song|
 |MEDIA\_ROOT|Backend|The root folder where media files (songs and album artworks) are stored. Additional sub-directories are created automatically if they do not exist. _This variable is optional if you run a docker container with a /data directory_|
