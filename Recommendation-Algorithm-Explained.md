@@ -7,7 +7,7 @@ The remommender recommends songs based on the measured emotional state of the us
 The model class used for the emotion estimation from speech is called SERProcessor (Speech Emotion Recognition Processor. The class is based on a [pre trained model by audeering](https://huggingface.co/audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim). The SERProcessors logic is also mostly inherited from the models page.
 
 Briefly, the SER model uses the raw audio input, which is normalized and processed by a convolutional feature encoder (CNN). These features are then passed through a transformer encoder to capture long-range dependencies in the speech signal. The output from the final transformer layer is averaged over time via global average pooling. This pooled representation is fed into a small feed-forward network (a hidden layer followed by an output layer) to predict emotional dimensions — arousal, dominance, and valence.
-[Source and additional informations](https://arxiv.org/pdf/2203.07378)
+[Source and additional informations](https://arxiv.org/pdf/2203.07378).
 
 ### Song Switch Probability
 
