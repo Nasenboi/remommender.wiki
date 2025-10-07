@@ -2,6 +2,7 @@
 The concept of this application (an application for recommending music based on emotion observed in real-time speech) poses two significant challenges:
 1. The retrieval of the emotion within real-time speech
 2. The translation of the retrieved data into a song recommendation
+
 Thus, there are two main components of the application: one component to derive emotions from speech, and one component to transform the data into a song recommendation.
 
 ### Design considerations
@@ -19,9 +20,33 @@ However, as far as we could tell, real-world, existing solutions and pre-trained
 
 $\text{latency}=\text{refreshTime}+\text{transferTime}+\text{processingTime}$
 
-After the recommendation has then been received and the song has been loaded, the playback can begin. We assumed that the changes in speech emotion would not be drastic and fast-paced over a short period of time, thus making this latency acceptable.
+Transfer time describes the transfer latency from frontend to backend and processing time describes the time it takes the backend to perform the SER analysis and generate a recommendation.
+
+After the recommendation has then been received by the frontend and the song has been loaded, the playback can begin. We assumed that drastic changes in speech emotion would not occur in rapid succession or short periods of time, thus making this latency acceptable.
 
 ## Current implementation (high-level)
 
+We decided on implementing the application as a web app with a REST backend and a TypeScript frontend. There are two major reasons for this:
+
+1. Browsers already provide various APIs out-of-the-box, for example to interact with a user's microphone (see [MediaStream Recording API](https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API)) or to play audio files.
+2. There are numerous libraries and frameworks to support both backend and frontend development.
+
+For a more in-depth summary of the technologies we used, see [[Architecture]].
+
+The following UML sequence diagram outlines the recommendation process:
 
 ![sequenzdiagramm empfehlungsprozess neu](https://github.com/user-attachments/assets/65da9a5e-b5b3-451f-95da-83d9e4741800)
+
+First, the frontend records an audio chunk using the microphone. The length of this chunk is the _refresh time_ explained above. Then, the frontend sends the recorded speech file to the REST backend which performs three actions:
+
+1. It performs the SER analysis
+2. It generates a song recommendation based on the features extracted from the speech file
+3. It calculates a _switch probability_, i.e. how drastic the emotion has changed compared to the previously observed emotion and how likely the song should therefore change
+
+If the switch probability returned by the backend exceeds a given threshold, the song is changed and a new song is played. This _switch threshold_ can be customized by the user within the frontend.
+
+We have also added a _session_ feature. If this feature is active, songs that have already been played are stored inside a session and are excluded from being recommended again. This ensures that no song is being played twice. If this feature is active, the frontend notifies the backend whenever a new song has started playing, as shown in the sequence diagram.
+
+Please note that the diagram is simplified. Method names / signatures might not match the names within the code. This is purely to improve readability.
+
+To learn more about how the underlying algorithms work, see [[Recommendation algorithm explained]].
