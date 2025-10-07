@@ -18,22 +18,22 @@ git clone https://github.com/Nasenboi/remommender.git
 > |- /Models  
 > |----|- \<ML Models\>  
 
-> Also Note: If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables. The rest will be done automatically by the startup script of the docker container.
+> Also Note: If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can specify the corresponding directories as environment variables. The rest will be done automatically by the startup script of the docker container.
 3. Run the docker compose command (in the project root folder) to build and run the containers.
 ```sh
 docker compose build backend frontend && docker compose up
+# If you don't want terminal output, you can run the stack detached by adding the option -d
 ```
-> Note: You may need to add sudo if permissions are failing.  
-> If you don't want terminal output, you can run the stack detached by adding the option -d
+> Note: You may need to add sudo if permissions are failing.
 
 ## Backend Server without Docker
-
+> Please note: There are major issues when trying to install / run essentia for Python on Windows. Therefore, we strongly recommend using a Docker container if you are on Windows.  
 To run the backend server without a Docker container, you need a python environment. You can use either conda or python venv. **It is important to use Python Version 3.9,** otherwise some packages cannot be installed.
 Install the necessary packages into your python environment.
 ```sh
 pip install -r requirements.txt
 ```
-After all packages are installed you have to check that the Django DB is up to date:
+After all packages are installed, make sure to set the necessary [[environment variables]]. Next you have to check that the Django SQL DB is up to date:
 ```sh
 python manage.py makemigrations &&
 python manage.py migrate
@@ -42,13 +42,10 @@ Then you can run the server:
 ```sh
 python manage.py runserver
 ```
-> Please note: There are major issues when trying to install / run essentia for Python on Windows. Therefore, we strongly recommend using a Docker container if you are on Windows.
-
-> Make sure to set the necessary [[environment variables]].
 
 ### Pre Calculated Data
 
-Not every song has to be uploaded by a user. If the emotional features of a song have already been extracted once, they can be imported into the application. All you need is a JSON file for each song which contains the song features, the song file and possibly an album artwork. You need to create a total of three folders: one containing all json files you want to upload to the server, one with the corresponding songs and one with the album artworks. The paths to the folders shall then be specified as an environment variable, see [[Environment Variables]].  
+Not every song has to be uploaded by a user. If the emotional features of a song have already been extracted once, they can be imported into the application. All you need is a JSON file containing the features, the song file itself and possibly an album artwork. You need to create a total of three folders: one containing all json files you want to upload to the server, one with the corresponding songs and one with the album artworks. The paths to the folders shall then be specified as an environment variable, see [[Environment Variables]].  
 Because of the origin of the source code, the pre calculated features object looks a bit different than the database schema the backend currently uses. Below is a JSON Example of what fields are necessary for the pre calculated features JSON object:
 ```json
 {
@@ -101,5 +98,5 @@ npm run dev
 * Make sure that the `VITE_BACKEND_BASE_URL` environment variable is set whenever you run the frontend. If you use Docker, this is preconfigured. If you do not use Docker, environment variables can also be loaded from a _.env_ file **in the project root folder**, the same location which the backend uses. For further information, see [[environment variables]].
 * If network requests to the backend fail, this is likely either because the backend is not running or the `FRONTEND_URL` environment variable is not correctly set. The backend needs the frontend URL to set the correct CORS headers. If these response headers are not correctly set by the backend, requests to the backend are blocked by the browser.
 
-## Deployment notes
+## Deployment Notes
 The application in its current state is **not intended for production deployment.** It contains several security issues, such as missing access controls or insecure session cookies. In its current state, it is meant to serve as a prototype / proof-of-concept only.
