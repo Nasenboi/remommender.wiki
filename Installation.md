@@ -17,7 +17,7 @@ git clone https://github.com/Nasenboi/remommender.git
 > |----|- db.sqlite3  
 > |----|- /Media  
 > |- /Models  
-> If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables
+> If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables. The rest will be done automatically by the startup script of the docker container.
 3. run the docker compose command (in the project root folder) to build and run the containers.
 ```sh
 docker compose build backend frontend && docker compose up
@@ -44,7 +44,17 @@ python manage.py runserver
 
 ### Pre Calculated Data
 
-Not every song has to be uploaded by a user. If the emotional features of a song have already been extracted once they can be used on a new, or different server. All you need is a json file per song, that contains the song features, the song file and maybe an album artwork to go along. You need to create a total of three folders: one containing all json files you want to upload to the server, one with the corresponding songs and one with the album artworks. The paths to the folders shall then be specified as an environment variable, see [[Environment Variables]].
+Not every song has to be uploaded by a user. If the emotional features of a song have already been extracted once they can be used on a new, or different server. All you need is a json file per song, that contains the song features, the song file and maybe an album artwork to go along. You need to create a total of three folders: one containing all json files you want to upload to the server, one with the corresponding songs and one with the album artworks. The paths to the folders shall then be specified as an environment variable, see [[Environment Variables]].  
+Because of the origin of the source code, the pre calculated features object looks a bit different than the database schema the backend currently uses. Below is a JSON Example of what fields are necessary for the pre calculated features JSON object:
+```json
+{
+  title: str
+  artist: str
+  features: {
+
+  }
+}
+```
 Lastly, you need to issue a custom Django command in the project root folder. However it is important that the backend server is currently not running, but all the necessary environment variables are set and you have a working and activated python enviroment. After validating these three things you can run:
 ```sh
 python manage.py add_pre_calculated_songs
