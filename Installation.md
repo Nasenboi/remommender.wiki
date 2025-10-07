@@ -97,7 +97,7 @@ npm run dev
 
 ### Troubleshooting
 * Make sure that the `VITE_BACKEND_BASE_URL` environment variable is set whenever you run the frontend. If you use Docker, this is preconfigured. If you do not use Docker, environment variables can also be loaded from a _.env_ file **in the project root folder**, the same location which the backend uses. For further information, see [[environment variables]].
-* If network requests to the backend fail, this is likely either because the backend is not running or the `FRONTEND_URL` environment variable is not correctly set. The backend needs this value to set the correct CORS headers.
+* If network requests to the backend fail, this is likely either because the backend is not running or the `FRONTEND_URL` environment variable is not correctly set. The backend needs the frontend URL to set the correct CORS headers. If these response headers are not correctly set by the backend, requests to the backend are blocked by the browser.
 
 ## Deployment notes
-The application in its current state is **not intended for production deployment.** It contains several security issues, such as missing access controls. In its current state, it is meant to serve as a prototype / proof-of-concept only.
+The application in its current state is **not intended for production deployment.** It contains several security issues, such as missing access controls or insecure session cookies. In its current state, it is meant to serve as a prototype / proof-of-concept only.
