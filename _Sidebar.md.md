@@ -7,4 +7,4 @@
 * **Development**
     * [[API Reference]]
     * [[Architecture]]
-    * [[Future Goals]]
+    * [[Future Enhancements]]
