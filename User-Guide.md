@@ -50,10 +50,11 @@ Additionally, previously played songs are saved in the session.
 If you end your current session and do not start a new one, previously played songs are not noted as well as the past emotion samples. First and foremost this will lead to a very high switch probability, meaning the song will change with every interval. Secondly songs may be recommended twice.
 
 <img alt="Session_Settings" src="https://github.com/user-attachments/assets/b6c6012b-678a-486a-9732-5c88856c616a" />
+
 |Setting|Description|
 |-|-|
-|Session|With the session switch you can start a new session and end the current one|
-|Clear Session|This button will clear your current session data|
+|Session|With the session switch you can start a new session and end the current one.|
+|Clear Session|This button will clear your current session data.|
 
 ## Filter Settings
 
@@ -61,11 +62,14 @@ The music recommendation may not only based on the estimated emotion of your voi
 You are free to add additional filters to the recommendation:
 
 <img alt="Filter_Settings" src="https://github.com/user-attachments/assets/714e382a-6b84-4126-8082-d696a18b0781" />
+
 |Setting|Description|
 |-|-|
-|Genre||
-|||
-|||
-|||
-|||
-|||
+|Genre|The genre of the song (each song has three most likely genres, predicted by an ML model, the genre chosen will be in the top three)|
+|Authenticity|An abstract value describing the uniqueness of a song. A high authenticity is more acoustic most of the time.|
+|Timeliness|An abstract value the likeliness that the song was composed for a modern era.|
+|Complexity|An abstract value descibing the musical complexity of the song overall.|
+|Danceability|An abstract value describing the likeliness to be a danceable track.|
+|Tonal|An abstract value describing the amount of tonality of the whole song.|
+|Voice|An abstract value describing the amount of voice in the whole song.|
+|BPM|The tempo of the song in beats per minute (BPM).|
