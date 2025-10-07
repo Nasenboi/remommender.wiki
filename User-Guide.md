@@ -9,7 +9,12 @@ To start an emotion based music recommendation session, visit the homepage of yo
 
 
 From there you can start recording your voice by clicking the microphone button. Allow the recording of your specified microphone, if the browser asks. Now the recommended music is ready to play!
-If no music is getting recommended yet, it could be because no Songs are present in the database, see next chapter. 
+If no music is getting recommended yet, it could be because no songs are present in the database, see next chapter. 
+
+You can display statistics as well:
+
+<img alt="remommender" src="https://github.com/user-attachments/assets/91e38091-e577-4677-b677-e8357b6f87d1" />
+
 
 # Add new Songs and Albums
 
