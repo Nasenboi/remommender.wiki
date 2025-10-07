@@ -1,19 +1,19 @@
-### Include additional features
+### Include Additional Features
 * Enhance recommendations by including more features within the algorithm, such as:
   * Speaking rate
   * Speaking loudness
   * Sentiment analysis of the spoken content, making the algorithm aware of the context of what is actually being said
 * Outcome of this change: more precise recommendation
 
-### Microphone level detection
+### Microphone Level Detection
 * Start recording only when words are actually being spoken instead of recording continuously
 * Outcome of this change: less performance overhead, less room for error because no unnecessary information is being processed, less unnecessary song changes
 
-### Smooth transition between songs
+### Smooth Transition Between Songs
 * Fade songs in and out when the song changes
 * Outcome of this change: smooth song transition
 
-### Filter by multiple genres
+### Filter by Multiple Genres
 * Allow the user to choose more than one genre when filtering recommendations
 * Outcome of this change: more filtering / customization options
 
