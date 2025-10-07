@@ -3,9 +3,8 @@
     * [[Installation]]
     * [[Environment Variables]]
     * [[User Guide]]
-* **Development**
     * [[Recommendation Algorithm Explained]]
+* **Development**
     * [[API Reference]]
-    * [[Contributing]]
     * [[Architecture]]
     * [[Future Goals]]
