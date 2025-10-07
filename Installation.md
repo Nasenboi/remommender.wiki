@@ -4,30 +4,29 @@ The remommender app will run on two Docker containers, managed by a single Docke
 Because these containers are not yet available on [Docker Hub](https://hub.docker.com/) they have to be built manually.
 
 To build the docker containers from the source code you have to:
-1. clone the repository
+1. Clone the repository
 ```sh
 git clone https://github.com/Nasenboi/remommender.git
 ```
-2. set important environment variables the docker compose file, see [[Environment Variables]].
-> Note: you only need to specify the data directory you want to mount.
-> The rest is set by default.
-> The path Structure should look like this if nothing else is specified:  
+2. Set important environment variables within the docker compose file, see [[Environment Variables]].
+> Note: You only need to specify the data directory you want to mount. The rest is set by default.
+> The path structure should look like this if nothing else is specified:  
 > /data  
 > |- /srv  
 > |----|- db.sqlite3  
 > |----|- /Media  
 > |- /Models  
 > If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables. The rest will be done automatically by the startup script of the docker container.
-3. run the docker compose command (in the project root folder) to build and run the containers.
+3. Run the docker compose command (in the project root folder) to build and run the containers.
 ```sh
 docker compose build backend frontend && docker compose up
 ```
-> Note: You may need to add sudo, if permissions are failing.  
+> Note: You may need to add sudo if permissions are failing.  
 > If you don't want terminal output, you can run the stack detached by adding the option -d
 
 ## Backend Server without Docker
 
-To run the backend server without a Docker container you need a python environment. You can use either conda, or python venv. **It is important to use Python Version 3.9** otherwise some packages cannot be installed.
+To run the backend server without a Docker container, you need a python environment. You can use either conda or python venv. **It is important to use Python Version 3.9,** otherwise some packages cannot be installed.
 Install the necessary packages into your python environment.
 ```sh
 pip install -r requirements.txt
@@ -41,10 +40,13 @@ Then you can run the server:
 ```sh
 python manage.py runserver
 ```
+> Please note: There are major issues when trying to install / run essentia for Python on Windows. Therefore, we strongly recommend using a Docker container if you are on Windows.
+
+> Make sure to set the necessary [[environment variables]].
 
 ### Pre Calculated Data
 
-Not every song has to be uploaded by a user. If the emotional features of a song have already been extracted once they can be used on a new, or different server. All you need is a json file per song, that contains the song features, the song file and maybe an album artwork to go along. You need to create a total of three folders: one containing all json files you want to upload to the server, one with the corresponding songs and one with the album artworks. The paths to the folders shall then be specified as an environment variable, see [[Environment Variables]].  
+Not every song has to be uploaded by a user. If the emotional features of a song have already been extracted once, they can be imported into the application. All you need is a JSON file for each song which contains the song features, the song file and possibly an album artwork. You need to create a total of three folders: one containing all json files you want to upload to the server, one with the corresponding songs and one with the album artworks. The paths to the folders shall then be specified as an environment variable, see [[Environment Variables]].  
 Because of the origin of the source code, the pre calculated features object looks a bit different than the database schema the backend currently uses. Below is a JSON Example of what fields are necessary for the pre calculated features JSON object:
 ```json
 {
@@ -71,7 +73,31 @@ Because of the origin of the source code, the pre calculated features object loo
     }
 }
 ```
-Lastly, you need to issue a custom Django command in the project root folder. However it is important that the backend server is currently not running, but all the necessary environment variables are set and you have a working and activated python enviroment. After validating these three things you can run:
+To import the data, you need to run a specific Django command in the project root folder. However, it is important that the backend server is currently not running, all the necessary environment variables are set and you have a working and activated python enviroment. After validating these three conditions, you can run:
 ```sh
 python manage.py add_pre_calculated_songs
 ```
+
+## Frontend
+### Starting the frontend without Docker
+For development purposes, starting a development server instead of building and serving the frontend within a Docker container is more sensible. To start a development server for the frontend, run the following commands:
+1. Change into the frontend directory
+```sh
+cd frontend/
+```
+2. Install all necessary packages
+```sh
+npm install
+```
+3. Start the development server
+```sh
+npm run dev
+```
+4. You can access the development server at the URL shown in the terminal, usually http://localhost:5173/
+
+### Troubleshooting
+* Make sure that the `VITE_BACKEND_BASE_URL` environment variable is set whenever you run the frontend. If you use Docker, this is preconfigured. If you do not use Docker, environment variables can also be loaded from a _.env_ file **in the project root folder**, the same location which the backend uses. For further information, see [[environment variables]].
+* If network requests to the backend fail, this is likely either because the backend is not running or the `FRONTEND_URL` environment variable is not correctly set. The backend needs this value to set the correct CORS headers.
+
+## Deployment notes
+The application in its current state is **not intended for production deployment.** It contains several security issues, such as missing access controls. In its current state, it is meant to serve as a prototype / proof-of-concept only.
