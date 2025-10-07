@@ -32,19 +32,40 @@ To verify that your music has been added to the database click on the library ic
 Now that you understand the base workflow and how to add new songs to the database, you may want to further customize your music recommendation session. This can be done via the settings button on the homepage. There are multiple settings you can edit.
 
 ## Base Settings
-<div style="display: flex; align-items: center; margin-bottom: 10px;">
+
 <img alt="Base_Settings" src="https://github.com/user-attachments/assets/27853320-c2ac-4aeb-9454-ee2126258549" />
-  <div style="margin-left: 20px;">Your Base Settings description</div>
-</div>
+
+|Setting|Description|
+|-|-|
+|Refresh Time| Sets the time interval in which your speech gets sent to the backend server. The lower the number the more reactive the music recommendation will be, whereas a higher value will lead to more stable experience. |
+|Switch Threshold|The threshold when the next song should be played, based on the slope of the current emotion, compared to the past emotion samples.|
+|Arousal / Valence Weight|This weight lets you decide if the song transitioning should be more biased to one of the two given emotion dimensions.|
+|Invert Arousal|This will invert the arousal value, which will lead to a song recommendation opposite of the estimated emotional arousal of your speech.|
+|Invert Valence|This will invert the valence value, which will lead to a song recommendation opposite of the estimated emotional valence of your speech.|
 
 ## Session Settings
-<div style="display: flex; align-items: center; margin-bottom: 10px;">
+
+To keep track of the estimated emotional state of your speech, cookies are used, which are stored as session.  
+Additionally, previously played songs are saved in the session.  
+If you end your current session and do not start a new one, previously played songs are not noted as well as the past emotion samples. First and foremost this will lead to a very high switch probability, meaning the song will change with every interval. Secondly songs may be recommended twice.
+
 <img alt="Session_Settings" src="https://github.com/user-attachments/assets/b6c6012b-678a-486a-9732-5c88856c616a" />
-  <div style="margin-left: 20px;">Your Base Settings description</div>
-</div>
+|Setting|Description|
+|-|-|
+|Session|With the session switch you can start a new session and end the current one|
+|Clear Session|This button will clear your current session data|
 
 ## Filter Settings
-<div style="display: flex; align-items: center; margin-bottom: 10px;">
+
+The music recommendation may not only based on the estimated emotion of your voice.  
+You are free to add additional filters to the recommendation:
+
 <img alt="Filter_Settings" src="https://github.com/user-attachments/assets/714e382a-6b84-4126-8082-d696a18b0781" />
-  <div style="margin-left: 20px;">Your Base Settings description</div>
-</div>
+|Setting|Description|
+|-|-|
+|Genre||
+|||
+|||
+|||
+|||
+|||
