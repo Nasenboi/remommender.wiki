@@ -41,7 +41,7 @@ First, the frontend records an audio chunk using the microphone. The length of t
 
 1. It performs the SER analysis
 2. It generates a song recommendation based on the features extracted from the speech file
-3. It calculates a _switch probability_, i.e. how drastic the emotion has changed compared to the previously observed emotion and how likely the song should therefore change
+3. It calculates a _switch probability_, i.e. how large the deviation of the emotion is compared to the previously observed values and how likely the song should therefore change
 
 If the switch probability returned by the backend exceeds a given threshold, the song is changed and a new song is played. This _switch threshold_ can be customized by the user within the frontend.
 
