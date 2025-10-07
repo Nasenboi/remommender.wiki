@@ -51,7 +51,7 @@ The frontend code is located in the _frontend_ folder. In this folder, there are
 | routes.tsx | TSX file | Contains the react-router RouteConfig. Defines the routes of the frontend and maps it to specific TSX files located in the _routes/_ folder. |
 
 #### Audio conversion
-Recording audio in a browser can be tricky because each browser vendor records audio in a different format, e.g., Firefox records in OGG, Chrome in an WebM container. To ensure compatibility with the backend, if OGG recording is not supported, [ffmpeg-wasm](https://ffmpegwasm.netlify.app/) is used within the frontend to convert the audio to WAV first. ffmpeg-wasm uses WebAssembly to run directly in the browser. The backend does not support WebM containers, meaning that without this workaround, the application would not be compatible with Google Chrome and other browsers which use the Blink engine.
+Recording audio in a browser can be tricky because each browser vendor records audio in a different format, e.g., Firefox records in OGG, Chrome in an WebM container. To ensure compatibility with the backend, if OGG recording is not supported, [ffmpeg-wasm](https://ffmpegwasm.netlify.app/) is used within the frontend to convert the audio to WAV first. ffmpeg-wasm uses WebAssembly to run directly in the browser. The backend does not support WebM containers, meaning that without this workaround, the application would not be compatible with Google Chrome and other Chromium-based browsers.
 
 ## Notebooks
 
