@@ -25,8 +25,22 @@ To verify that your music has been added to the database click on the library ic
 <img alt="Album_Page" src="https://github.com/user-attachments/assets/ebd22ab8-d678-4168-b96f-c3d352af08b2" />
 
 > Note: If you just want to hear some music, you can play the songs from there!  
-> Click on any album and you will see the included songs, there you can play one, or all of them.
+> Click on any album and you will see a list of included songs, there you can play one, or all of them.
 
 # Settings
+
+Now that you understand the base workflow and how to add new songs to the database, you may want to further customize your music recommendation session. This can be done via the settings button on the homepage. There are multiple settings you can edit.
+
+## Base Settings
+
+<img alt="Base_Settings" src="https://github.com/user-attachments/assets/27853320-c2ac-4aeb-9454-ee2126258549" />
+
+
+## Session Settings
+
+<img alt="Session_Settings" src="https://github.com/user-attachments/assets/b6c6012b-678a-486a-9732-5c88856c616a" />
+
+
+## Filter Settings
 
 
