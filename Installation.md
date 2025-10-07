@@ -9,8 +9,17 @@ To build the docker containers from the source code you have to:
 git clone https://github.com/Nasenboi/remommender.git
 ```
 2. Set important environment variables within the docker compose file, see [[Environment Variables]].
-> You **need to specify the data directory** you want to mount. The rest is set by default.
-> The path structure should look like this if nothing else is specified:  
+
+You **need to specify the data directory** you want to mount. The rest is set by default.
+The data directory can be specified within the Docker Compose file as follows:
+```yaml
+# ...
+volumes:
+  - "C:/Users/<username>/remommender_data:/data"
+# ...
+```
+Replace _C:/Users/\<username\>/remommender\_data_ with the path on your local filesystem. _:/data_ means that the specified folder on your own filesystem will be mounted at _/data_ within the container filesystem.
+> The path structure within your local directory should look like this if nothing else is specified:  
 > /data  
 > |- /srv  
 > |----|- db.sqlite3  
@@ -24,9 +33,13 @@ git clone https://github.com/Nasenboi/remommender.git
 > |----|- \<...\>  
 
 > Also Note: If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can specify the corresponding directories as environment variables. The rest will be done automatically by the startup script of the docker container.
-3. Run the docker compose command (in the project root folder) to build and run the containers.
+3. Run the docker compose command (in the project root folder) to build.
 ```sh
-docker compose build backend frontend && docker compose up
+docker compose build backend frontend
+```
+4. Run the containers
+```sh
+docker compose up
 # If you don't want terminal output, you can run the stack detached by adding the option -d
 ```
 > Note: You may need to add sudo if permissions are failing.
@@ -40,7 +53,9 @@ pip install -r requirements.txt
 ```
 After all packages are installed, make sure to set the necessary [[environment variables]]. Next you have to check that the Django SQL DB is up to date:
 ```sh
-python manage.py makemigrations &&
+python manage.py makemigrations
+```
+```sh
 python manage.py migrate
 ```
 Then you can run the server:
