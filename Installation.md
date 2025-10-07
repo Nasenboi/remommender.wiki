@@ -9,7 +9,7 @@ To build the docker containers from the source code you have to:
 git clone https://github.com/Nasenboi/remommender.git
 ```
 2. Set important environment variables within the docker compose file, see [[Environment Variables]].
-> Note: You only need to specify the data directory you want to mount. The rest is set by default.
+> You **need to specify the data directory** you want to mount. The rest is set by default.
 > The path structure should look like this if nothing else is specified:  
 > /data  
 > |- /srv  
