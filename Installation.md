@@ -53,7 +53,7 @@ Because of the origin of the source code, the pre calculated features object loo
   "album": "str",
   "ids": {
     "artwork_id": "str",
-    "track_id": "str"
+    "track_id": "str",
   },
   "features": {
     "valence": "float",
@@ -64,12 +64,11 @@ Because of the origin of the source code, the pre calculated features object loo
     "danceability": "float",
     "tonal": "float",
     "voice": "float", 
-    "bpm": "int"
-  },
-  "genres": {
-     "top3_genres": {},
-     "all_genres": {},
-  }
+    "bpm": "int",
+    "genres": {
+       "top3_genres": {},
+       "all_genres": {},
+    }
 }
 ```
 Lastly, you need to issue a custom Django command in the project root folder. However it is important that the backend server is currently not running, but all the necessary environment variables are set and you have a working and activated python enviroment. After validating these three things you can run:
