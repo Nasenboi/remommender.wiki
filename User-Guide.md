@@ -8,7 +8,7 @@ To start an emotion based music recommendation session, visit the homepage of yo
 <img alt="Homepage" src="https://github.com/user-attachments/assets/386ce130-d793-4d71-9bab-35e6192b348c" />
 
 
-From there you can start recording your voice by pressing the microphone button, allow the recording of your specified microphone, if the browser asks and the music is ready to play!
+From there you can start recording your voice by clicking the microphone button. Allow the recording of your specified microphone, if the browser asks. Now the recommended music is ready to play!
 If no music is getting recommended yet, it could be because no Songs are present in the database, see next chapter. 
 
 # Add new Songs and Albums
@@ -18,18 +18,18 @@ To do this, click on the plus icon of the left sidebar on the homepage. This wil
 
 <img alt="New_Song_Page" src="https://github.com/user-attachments/assets/61c91941-1f8c-4dcb-8a6f-e88cd07435f2" />
 
-Fill the form and upload a song, to add it to the database. You can choose to either create a new album with it, or use an existing one. Of course you can add an artwork for the album as well.  
+Fill the form and upload a song to add it to the database. You can choose to either create a new album with it, or use an existing one. Of course you can add an album artwork as well.  
 
-To verify that your music has been added to the database click on the library icon of the sidebar. This will navigate you to the albums page, which shows you all available albums:
+To verify that your music has been added to the database click on the library icon on the left sidebar. This will lead you to the albums page, which shows all available albums:
 
 <img alt="Album_Page" src="https://github.com/user-attachments/assets/ebd22ab8-d678-4168-b96f-c3d352af08b2" />
 
 > Note: If you just want to hear some music, you can play the songs from there!  
-> Click on any album and you will see a list of included songs, there you can play one, or all of them.
+> Click on any album and you will see the songs it contains. You can either play one, or all of them.
 
 # Settings
 
-Now that you understand the base workflow and how to add new songs to the database, you may want to further customize your music recommendation session. This can be done via the settings button on the homepage. There are multiple settings you can edit.
+Now that you understand the basic workflow and how to add new songs to the database, you may want to further customize your music recommendation session. This can be done via the settings button on the homepage. There are multiple settings you can edit.
 
 ## Base Settings
 
@@ -37,7 +37,7 @@ Now that you understand the base workflow and how to add new songs to the databa
 
 |Setting|Description|
 |-|-|
-|Refresh Time| Sets the time interval in which your speech gets sent to the backend server. The lower the number the more reactive the music recommendation will be, whereas a higher value will lead to more stable experience. |
+|Refresh Time|Sets the time interval in which your speech gets sent to the backend server. The lower the number the more reactive the music recommendation will be, whereas a higher value will lead to more stable experience. |
 |Switch Threshold|The threshold when the next song should be played, based on the slope of the current emotion, compared to the past emotion samples.|
 |Arousal / Valence Weight|This weight lets you decide if the song transitioning should be more biased to one of the two given emotion dimensions.|
 |Invert Arousal|This will invert the arousal value, which will lead to a song recommendation opposite of the estimated emotional arousal of your speech.|
@@ -45,9 +45,8 @@ Now that you understand the base workflow and how to add new songs to the databa
 
 ## Session Settings
 
-To keep track of the estimated emotional state of your speech, cookies are used, which are stored as session.  
-Additionally, previously played songs are saved in the session.  
-If you end your current session and do not start a new one, previously played songs are not noted as well as the past emotion samples. First and foremost this will lead to a very high switch probability, meaning the song will change with every interval. Secondly songs may be recommended twice.
+To keep track of the estimated emotional state of your speech, session cookies are used. Previously played songs are saved in the session as well.  
+> Note: If you end your current session and do not start a new one, previously played songs are not noted as well as the past emotion samples. > First and foremost this will lead to a very high switch probability, meaning the song will change with every interval. Secondly songs may be > recommended twice.
 
 <img alt="Session_Settings" src="https://github.com/user-attachments/assets/b6c6012b-678a-486a-9732-5c88856c616a" />
 
