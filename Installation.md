@@ -11,7 +11,7 @@ git clone https://github.com/Nasenboi/remommender.git
 2. set important environment variables the docker compose file, see [[Environment Variables]].
 > Note: you only need to specify the data directory you want to mount.
 > The rest is set by default.
-> The path Structure should look like this for a single data directory:
+> The path Structure should look like this for a single data directory:  
 > /data  
 > |- /srv  
 > |----|- db.sqlite3  
