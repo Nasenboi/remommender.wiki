@@ -15,7 +15,7 @@ git clone https://github.com/Nasenboi/remommender.git
 > |- /srv  
 > |----|- db.sqlite3  
 > |----|- /Media  
-> |- /Models
+> |- /Models  
 > |----|- <ML Models>  
 
 > Also Note: If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables. The rest will be done automatically by the startup script of the docker container.
