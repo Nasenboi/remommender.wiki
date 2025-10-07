@@ -12,11 +12,11 @@ git clone https://github.com/Nasenboi/remommender.git
 > Note: you only need to specify the data directory you want to mount.
 > The rest is set by default.
 > The path Structure should look like this for a single data directory:
-> /data
-> |- /srv
-> |----|- db.sqlite3
-> |----|- /Media
-> |- /Models
+> /data  
+> |- /srv  
+> |----|- db.sqlite3  
+> |----|- /Media  
+> |- /Models  
 > If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables
 3. run the docker compose command (in the project root folder) to build and run the containers. _(You may need to add sudo)_
 ```sh
