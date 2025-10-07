@@ -11,7 +11,7 @@ git clone https://github.com/Nasenboi/remommender.git
 2. set important environment variables the docker compose file, see [[Environment Variables]].
 > Note that you mostly only need to specify the data directory you want to mount.
 > The rest is set by default.
-> If you have [pre calculated data](), you can also specify the corresponding directories as environment variables
+> If you have [pre calculated data](https://github.com/Nasenboi/remommender/wiki/Installation#pre-calculated-data), you can also specify the corresponding directories as environment variables
 3. run the docker compose command (in the project root folder) to build and run the containers. _(You may need to add sudo)_
 ```sh
 docker compose build backend frontend && docker compose up
