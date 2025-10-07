@@ -1,6 +1,6 @@
 ## Server Setup
 
-The server will need two docker containers, one for the backend (django ninja api server) and one for the frontend (react server).
+The remommender app will run on two Docker containers, managed by a single Docker compose stack: one for the _backend_ (django ninja api server) and one for the _frontend_ (react server).
 Because these containers are not yet available on [Docker Hub](https://hub.docker.com/) they have to be built manually.
 
 To build the docker containers from the source code you have to:
